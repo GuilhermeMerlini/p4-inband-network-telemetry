@@ -1,0 +1,8 @@
+build/
+logs/
+pcaps/
+*.pcap
+__pycache__/
+*.pyc
+\#*\#
+*~
