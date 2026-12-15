@@ -116,7 +116,7 @@ avisa que a telemetria está incompleta:
 <img src="docs/img/resultado-mtu.png" alt="Saída do receive.py com alerta de estouro de MTU" width="600">
 
 O relatório completo do trabalho, com as decisões de implementação, está em
-[`docs/relatorio.tex`](docs/relatorio.tex).
+[`docs/relatorio.pdf`](docs/relatorio.pdf).
 
 ## Tecnologias
 
