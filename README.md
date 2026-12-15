@@ -100,6 +100,24 @@ make stop
 make clean
 ```
 
+## Resultados
+
+**Telemetria salto a salto.** Pacote enviado de `h2` para `h1`, passando por
+`s2` e `s1`. O receptor mostra o registro de cada switch (ID, portas de entrada
+e saída e timestamp de enfileiramento) e, em seguida, o pacote IPv4 original
+intacto:
+
+<img src="docs/img/resultado-int.png" alt="Saída do receive.py com dois saltos de telemetria" width="420">
+
+**Proteção de MTU.** Com um pacote próximo de 1500 bytes, os switches não inserem
+registros, para não ultrapassar o MTU, e marcam a flag `estouro_mtu`. O receptor
+avisa que a telemetria está incompleta:
+
+<img src="docs/img/resultado-mtu.png" alt="Saída do receive.py com alerta de estouro de MTU" width="600">
+
+O relatório completo do trabalho, com as decisões de implementação, está em
+[`docs/relatorio.tex`](docs/relatorio.tex).
+
 ## Tecnologias
 
 P4₁₆ · BMv2 (`simple_switch_grpc`) · P4Runtime · Mininet · Python · Scapy
